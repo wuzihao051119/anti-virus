@@ -1,0 +1,1242 @@
+WEBVTT
+
+1
+00:00:02.670 --> 00:00:03.430
+motoruser: Great.
+
+2
+00:00:03.630 --> 00:00:06.259
+motoruser: Alright, I'm gonna share again.
+
+3
+00:00:06.460 --> 00:00:07.190
+Brianna Kaplan: Okay.
+
+4
+00:00:07.570 --> 00:00:11.549
+Brianna Kaplan: I don't know if I necessarily have anything to show you unless you want to try
+
+5
+00:00:12.133 --> 00:00:12.426
+motoruser: Like.
+
+6
+00:00:13.170 --> 00:00:14.170
+Brianna Kaplan: To download
+
+7
+00:00:14.170 --> 00:00:16.650
+motoruser: There are 2 videos, and then
+
+8
+00:00:16.650 --> 00:00:20.600
+Brianna Kaplan: If you download everything there, there will be 3 scene videos
+
+9
+00:00:21.980 --> 00:00:26.600
+Brianna Kaplan: So there will be one without the gaze point, and then there will be 2 with the gaze point
+
+10
+00:00:27.650 --> 00:00:30.580
+Brianna Kaplan: one with the gaze point has the gray screen
+
+11
+00:00:31.050 --> 00:00:32.000
+motoruser: Okay.
+
+12
+00:00:32.009 --> 00:00:40.159
+Brianna Kaplan: Now this is because the Icam and the scene cam record at different speeds
+
+13
+00:00:41.100 --> 00:00:42.010
+motoruser: Oh!
+
+14
+00:00:42.510 --> 00:00:43.180
+Brianna Kaplan: Because
+
+15
+00:00:43.970 --> 00:01:01.070
+Brianna Kaplan: the eye cam is much faster, so that it can get like every teeny, tiny movement of the eyes. And the scene, cam doesn't need to be that fast like it's, I think, probably 30 frames per second or something, and the eye is much faster. And so, because of that.
+
+16
+00:01:01.380 --> 00:01:06.020
+Brianna Kaplan: there can be differences in the times that they start recording
+
+17
+00:01:07.740 --> 00:01:21.219
+Brianna Kaplan: And sometimes there are just like weird differences in that time. But the system starts getting fixations. The second, the Icam is recorded, not the scene. Cam so technically, you can have fixations
+
+18
+00:01:21.550 --> 00:01:23.640
+Brianna Kaplan: before you have a scene
+
+19
+00:01:24.250 --> 00:01:24.810
+motoruser: Okay.
+
+20
+00:01:24.810 --> 00:01:27.680
+Brianna Kaplan: So they add that gray screen at the beginning.
+
+21
+00:01:28.370 --> 00:01:32.270
+Brianna Kaplan: so that then your eye and your gaze are synced
+
+22
+00:01:32.270 --> 00:01:32.880
+motoruser: Fine.
+
+23
+00:01:32.880 --> 00:01:33.480
+Brianna Kaplan: Yes, the
+
+24
+00:01:33.480 --> 00:01:35.909
+motoruser: So you use this and this to sync
+
+25
+00:01:35.910 --> 00:01:44.300
+Brianna Kaplan: Yes, use the gray screen one they should. They should be synced like the fur. There you shouldn't have to do anything the timing should match up
+
+26
+00:01:44.300 --> 00:01:47.319
+motoruser: I see there are a few frames.
+
+27
+00:01:47.500 --> 00:01:50.319
+motoruser: a few gray frames. In the beginning of this video
+
+28
+00:01:50.320 --> 00:01:59.799
+Brianna Kaplan: Yes, but that's very important, because if you're not using the gray screen one, it's not synced to the Icam, and your fixation file is not synced
+
+29
+00:02:02.960 --> 00:02:04.339
+motoruser: Sorry. Say that again
+
+30
+00:02:04.600 --> 00:02:07.510
+Brianna Kaplan: If if you don't use the gray screen, one
+
+31
+00:02:07.720 --> 00:02:12.479
+motoruser: Your scene isn't synced with your eye, and your scene isn't synced with your fixations.
+
+32
+00:02:12.950 --> 00:02:13.520
+motoruser: Your fixation
+
+33
+00:02:13.520 --> 00:02:15.100
+Brianna Kaplan: File match
+
+34
+00:02:15.100 --> 00:02:15.870
+motoruser: Is also
+
+35
+00:02:15.870 --> 00:02:16.550
+Brianna Kaplan: Screen
+
+36
+00:02:16.965 --> 00:02:24.860
+motoruser: Okay, okay. So fixation. You need to use this to have the right timing for fixation. Spreadsheet. Got it
+
+37
+00:02:24.860 --> 00:02:30.660
+Brianna Kaplan: And because the calibration is so good you oftentimes don't need the Icam while you're coding
+
+38
+00:02:31.720 --> 00:02:41.829
+Brianna Kaplan: But you need to know, like, if it happens to slide into a position that makes the data unusable, because again, there will still be fixations, even if they aren't correct.
+
+39
+00:02:42.670 --> 00:02:50.680
+motoruser: Okay, got it. Very important trick. That must be you for a long time
+
+40
+00:02:50.680 --> 00:02:51.140
+Brianna Kaplan: I didn't.
+
+41
+00:02:51.140 --> 00:02:51.850
+Brianna Kaplan: Yeah.
+
+42
+00:02:51.850 --> 00:02:57.890
+Brianna Kaplan: it was horrible. So the problem was, our lab tech was sometimes using the one with the grease gray
+
+43
+00:02:57.890 --> 00:02:59.740
+motoruser: Oh, I see!
+
+44
+00:03:00.260 --> 00:03:04.589
+Brianna Kaplan: And so it took us a really long time to figure it out, and I was like
+
+45
+00:03:05.130 --> 00:03:09.820
+Brianna Kaplan: I was the one who caught it. But I wasn't doing Roi coding that often
+
+46
+00:03:10.700 --> 00:03:16.590
+Brianna Kaplan: But like, because I know what it should look like. I was like, something is wrong here. And so we had to recode like
+
+47
+00:03:17.060 --> 00:03:19.520
+Brianna Kaplan: 15 to 20 files
+
+48
+00:03:19.940 --> 00:03:22.410
+motoruser: Oh, no! That was horrible!
+
+49
+00:03:22.410 --> 00:03:28.859
+Brianna Kaplan: Yeah. So yeah, make sure you use the gray screen one and like, before you code
+
+50
+00:03:29.700 --> 00:03:33.790
+Brianna Kaplan: each file. It's a i mean, I I like to watch through
+
+51
+00:03:34.320 --> 00:03:37.149
+Brianna Kaplan: some of the video, anyway, because
+
+52
+00:03:37.560 --> 00:03:59.970
+Brianna Kaplan: with parents it's usually pretty fine sometimes with kids, especially the gaze point is just a little off, like, even though it looked good when you were calibrating, and it like looked fine while you were running it. Sometimes when you actually go to code, and you're going frame by frame, it just seems a little off. And so it's a good idea to watch part of the video, just like in real time or half speed to see
+
+53
+00:03:59.970 --> 00:04:00.600
+motoruser: You.
+
+54
+00:04:01.010 --> 00:04:03.910
+Brianna Kaplan: How good it is before you start coding.
+
+55
+00:04:04.190 --> 00:04:16.280
+Brianna Kaplan: And so, while you're doing that, you can just triple check that like the exact timing of your fixations in data view, like the cell highlighting matches, the exact timing of your gaze point moving
+
+56
+00:04:16.660 --> 00:04:18.110
+Brianna Kaplan: just to triple check
+
+57
+00:04:18.720 --> 00:04:19.060
+motoruser: Shouldn't.
+
+58
+00:04:19.060 --> 00:04:27.879
+Brianna Kaplan: Have a problem. But just be aware, like, especially if you're chunk, if you're gonna do anything to cut your videos before you code them
+
+59
+00:04:28.060 --> 00:04:30.739
+motoruser: And you're gonna then have to cut the fixations
+
+60
+00:04:31.020 --> 00:04:36.820
+Brianna Kaplan: You want to make sure that everything's perfectly aligned. And like when you're in people cloud.
+
+61
+00:04:37.270 --> 00:04:42.720
+Brianna Kaplan: you can see the gaze moving
+
+62
+00:04:43.610 --> 00:04:45.669
+Brianna Kaplan: in the video when you play it
+
+63
+00:04:50.930 --> 00:04:52.350
+motoruser: Visualization.
+
+64
+00:04:52.720 --> 00:04:53.059
+Brianna Kaplan: If you
+
+65
+00:04:55.040 --> 00:04:55.700
+motoruser: Okay.
+
+66
+00:04:55.700 --> 00:04:58.140
+Brianna Kaplan: Play the video? Does it have the gaze point
+
+67
+00:05:00.190 --> 00:05:01.720
+motoruser: Yes.
+
+68
+00:05:01.720 --> 00:05:02.210
+Brianna Kaplan: Okay.
+
+69
+00:05:02.560 --> 00:05:03.070
+motoruser: Oh, okay.
+
+70
+00:05:04.920 --> 00:05:06.950
+Brianna Kaplan: Those dots have a number
+
+71
+00:05:07.660 --> 00:05:08.460
+motoruser: Yes.
+
+72
+00:05:08.640 --> 00:05:13.560
+Brianna Kaplan: Yeah. So if you, if for some reason you need to backtrack.
+
+73
+00:05:13.710 --> 00:05:16.389
+Brianna Kaplan: you shouldn't have to. But we I had to figure all this out
+
+74
+00:05:18.900 --> 00:05:25.150
+Brianna Kaplan: each one of those row. Each one of those points will be a row in your fixation. File.
+
+75
+00:05:25.540 --> 00:05:26.380
+motoruser: Oh!
+
+76
+00:05:26.380 --> 00:05:42.439
+Brianna Kaplan: And it gives the ordinal of the fixation. So you can always map back. And and so like, you know, if your fixation 37 in your database file seems off, but your fixation 37 in. Pupil cloud seems fine, like. Something's weird with your syncing
+
+77
+00:05:43.820 --> 00:05:45.080
+motoruser: I see.
+
+78
+00:05:45.330 --> 00:05:50.269
+motoruser: So when you export, do you also export with this line, and then also the circle
+
+79
+00:05:50.270 --> 00:05:53.639
+Brianna Kaplan: The line. It only has the the red.
+
+80
+00:05:54.810 --> 00:06:00.129
+motoruser: We don't. It won't export with those numbers that's just like for to help you
+
+81
+00:06:00.600 --> 00:06:03.509
+Brianna Kaplan: In Pupil Cloud to like. Make sure you're it looks good
+
+82
+00:06:04.010 --> 00:06:08.289
+motoruser: Is that normal to have like this Red dog shaking
+
+83
+00:06:09.150 --> 00:06:11.340
+Brianna Kaplan: Yeah. It's a little bit shaky.
+
+84
+00:06:11.570 --> 00:06:13.189
+motoruser: It's it's shaky. Yeah.
+
+85
+00:06:14.070 --> 00:06:18.950
+Brianna Kaplan: But the data itself should be fine. It's just because it's so precise that, like
+
+86
+00:06:19.360 --> 00:06:22.329
+Brianna Kaplan: Our eyes are never exactly in the same place.
+
+87
+00:06:22.920 --> 00:06:29.479
+Brianna Kaplan: more than one like, however, you know, for more than a few frames. And so it's just capturing that jitter
+
+88
+00:06:30.180 --> 00:06:31.110
+motoruser: Okay, got it?
+
+89
+00:06:31.110 --> 00:06:31.600
+Brianna Kaplan: I think it's
+
+90
+00:06:31.600 --> 00:06:32.040
+motoruser: Did you
+
+91
+00:06:32.040 --> 00:06:33.656
+Brianna Kaplan: That it's a good tracker
+
+92
+00:06:34.377 --> 00:06:41.470
+motoruser: When you export data, do you have to like, do some filtering anything on this panel on this
+
+93
+00:06:41.775 --> 00:07:00.380
+Brianna Kaplan: That's just where you add like, that's just where you add the the gaze, point on and make sure that it's the color, and like the size and stuff that you want. There also is a way. Just so, you know, if if some at some point your gaze is off like, you notice that it's always a little bit high.
+
+94
+00:07:01.230 --> 00:07:05.640
+Brianna Kaplan: No here, but like in the desktop version of people, cloud
+
+95
+00:07:05.770 --> 00:07:08.460
+motoruser: There's a way to give it an offset.
+
+96
+00:07:08.900 --> 00:07:10.690
+motoruser: Oh, I see
+
+97
+00:07:10.690 --> 00:07:17.799
+Brianna Kaplan: It applies it to the whole video. But if you notice that like, it's always high, you can just lower it by a few points, and it'll stay
+
+98
+00:07:18.160 --> 00:07:20.969
+motoruser: Oh, so there's a desktop version of this
+
+99
+00:07:21.410 --> 00:07:24.149
+motoruser: platform. So you need to download the desktop
+
+100
+00:07:24.150 --> 00:07:27.390
+Brianna Kaplan: We? We use the web browser
+
+101
+00:07:27.610 --> 00:07:34.659
+Brianna Kaplan: to like, do this to like download all of our videos. And then, if we want to add an offset. We use the desktop version
+
+102
+00:07:35.340 --> 00:07:39.949
+motoruser: Oh, are they all like the they? They all have the same data. Or do you
+
+103
+00:07:39.950 --> 00:07:40.810
+Brianna Kaplan: I don't know
+
+104
+00:07:41.090 --> 00:07:41.680
+motoruser: Okay.
+
+105
+00:07:41.680 --> 00:07:49.819
+Brianna Kaplan: I've never used the desktop version, but if you want to talk to our lab tech, I'm sure he would be happy to go through that with you.
+
+106
+00:07:50.280 --> 00:07:54.509
+motoruser: If if I have, if I have further questions, maybe I'll I'll ask you for
+
+107
+00:07:54.510 --> 00:07:55.680
+Brianna Kaplan: Yeah, yeah, for sure.
+
+108
+00:07:55.680 --> 00:08:00.410
+motoruser: Maybe connect me to him. So when when I collaborate
+
+109
+00:08:00.730 --> 00:08:08.259
+motoruser: well, in terms of the a little bit offset thing, I didn't notice when I calibrate, and there are 2 things that
+
+110
+00:08:08.540 --> 00:08:12.969
+motoruser: sound does not look very good. So when I put this on my eye
+
+111
+00:08:15.490 --> 00:08:17.370
+motoruser: well, a lot of times. It's
+
+112
+00:08:17.810 --> 00:08:26.170
+motoruser: a lot of times when I put on a doll eyes. It's pretty good, but for some reason there are times. Look here, you can see both
+
+113
+00:08:26.480 --> 00:08:29.329
+Brianna Kaplan: You're still screen sharing so I can't see very well
+
+114
+00:08:30.930 --> 00:08:44.129
+motoruser: So here you can see 2 eyes, and then they are like apart away from each other. And then there are times when the the 2 eyes are really like touching. I'm not sure if that's like people people.
+
+115
+00:08:46.330 --> 00:08:46.960
+motoruser: Yeah.
+
+116
+00:08:46.960 --> 00:08:47.540
+Brianna Kaplan: It shouldn't.
+
+117
+00:08:48.060 --> 00:08:48.510
+Brianna Kaplan: Bulging.
+
+118
+00:08:48.510 --> 00:08:49.290
+motoruser: Thing.
+
+119
+00:08:49.290 --> 00:08:57.219
+Brianna Kaplan: Like as long as again, as long it shouldn't matter if they're touching. As long as you can still see the eye. Well, in both views
+
+120
+00:08:58.300 --> 00:09:07.344
+motoruser: There was one mom where I like. We can see part of both eyes like that.
+
+121
+00:09:07.910 --> 00:09:19.540
+Brianna Kaplan: I don't know. I mean, if people's eyes are very close together. If people's eyes are very close together, there's not much you can do, I would still run it, and then afterwards see if the data looks usable.
+
+122
+00:09:20.120 --> 00:09:32.410
+motoruser: Yeah. So for for this parent, I think when I I showed this parent this cross, it's like a little up and then to the left, and that's where maybe the offset thing need to be.
+
+123
+00:09:32.410 --> 00:09:36.360
+Brianna Kaplan: You know that you can adjust the gaze point right
+
+124
+00:09:36.900 --> 00:09:39.190
+motoruser: How wait? How? How did you adjust the gates? Point
+
+125
+00:09:39.190 --> 00:09:41.892
+Brianna Kaplan: And young. You're not changing the gaze point
+
+126
+00:09:42.570 --> 00:09:46.683
+motoruser: No, I just put it on, and it just like, let it ride.
+
+127
+00:09:51.320 --> 00:09:57.210
+motoruser: All right. That's good meeting our meeting today. To change the case. Point
+
+128
+00:09:57.210 --> 00:09:57.729
+Brianna Kaplan: When you're on
+
+129
+00:09:58.490 --> 00:10:02.099
+motoruser: You know. Yeah, okay, on the same view.
+
+130
+00:10:02.100 --> 00:10:03.769
+Brianna Kaplan: Drag, the circle.
+
+131
+00:10:04.190 --> 00:10:07.579
+motoruser: Okay, drag the search. Currently, it's quite good. But I can.
+
+132
+00:10:08.030 --> 00:10:11.656
+motoruser: Oh, I can drag the circle. That's how
+
+133
+00:10:13.606 --> 00:10:18.950
+motoruser: okay, cancel. Oh, I see. So if it doesn't look good, then I drag historical.
+
+134
+00:10:18.950 --> 00:10:20.840
+motoruser: I got just doesn't offset
+
+135
+00:10:21.010 --> 00:10:25.979
+Brianna Kaplan: Yeah, it automatically retrains the model like, no, this is where you're looking
+
+136
+00:10:26.443 --> 00:10:31.140
+motoruser: Parents. It's usually pretty good, but we almost always have to do it for kids.
+
+137
+00:10:31.840 --> 00:10:38.539
+motoruser: Oh, so would you make sure that the eyes are in the right spot before you drag the circle
+
+138
+00:10:38.540 --> 00:10:39.070
+Brianna Kaplan: Yes.
+
+139
+00:10:39.070 --> 00:10:45.900
+motoruser: Okay. So you don't. So like, make sure there's nothing else you can change with I. And then, if it's still off, then drag
+
+140
+00:10:45.900 --> 00:10:48.560
+Brianna Kaplan: Yeah, because if you're gonna be changing the eyes.
+
+141
+00:10:48.970 --> 00:10:56.180
+Brianna Kaplan: the gaze is gonna change, anyway. So like you can't change the off, you can't drag it before you make sure the eyes are good.
+
+142
+00:10:56.840 --> 00:11:04.393
+motoruser: Okay, that's very important to know. The guy who trained me tell didn't tell me that.
+
+143
+00:11:05.130 --> 00:11:11.252
+motoruser: Well, the guy who trained me is just like a dealer who just
+
+144
+00:11:11.690 --> 00:11:14.360
+Brianna Kaplan: Should know how to fix the calibration
+
+145
+00:11:14.647 --> 00:11:15.510
+motoruser: I don't know
+
+146
+00:11:15.510 --> 00:11:23.310
+Brianna Kaplan: That's crazy. We yeah, I mean, we we do that every single time, even with parents, we, we make sure that it's like exactly in the right spot.
+
+147
+00:11:23.600 --> 00:11:30.690
+Brianna Kaplan: but you have to keep them looking at the right. You play around with it, because while you're dragging, they have to still be looking at the same thing
+
+148
+00:11:32.496 --> 00:11:40.410
+Brianna Kaplan: And then know that you can't change it while you're recording, you have to do.
+
+149
+00:11:41.420 --> 00:11:47.239
+Brianna Kaplan: And then if for some reason, things get off, and you want to fix it. You have to stop recording, change it and then start recording again.
+
+150
+00:11:47.240 --> 00:11:49.889
+motoruser: Okay. Okay. Okay. I see.
+
+151
+00:11:49.890 --> 00:11:54.919
+Brianna Kaplan: Are you casting it while you're recording so that you can see the scene? View
+
+152
+00:11:56.723 --> 00:11:58.019
+motoruser: Say that again. Well.
+
+153
+00:11:58.020 --> 00:12:05.240
+Brianna Kaplan: Do you know, you can cast the scene view to a computer, right? So that you're watching their scene view while the study's going
+
+154
+00:12:05.630 --> 00:12:19.090
+motoruser: Yes, yes, the problem is, we were like one of us. The assist person is like busy doing stuff. I'm like busy asking questionnaire. And it's really looking at the computer. But I think ideally
+
+155
+00:12:19.493 --> 00:12:21.509
+Brianna Kaplan: Like during during free play.
+
+156
+00:12:23.900 --> 00:12:24.550
+motoruser: I think
+
+157
+00:12:24.550 --> 00:12:35.069
+Brianna Kaplan: Okay. I mean, it should be fine. It should be fine for parents. But if you're running kids, you need someone every few minutes looking at the screen to make sure that they haven't moved. It
+
+158
+00:12:35.530 --> 00:12:37.239
+motoruser: Got it. That's good advice.
+
+159
+00:12:37.500 --> 00:12:48.480
+motoruser: Got it? So yes, there's like a white like a QR code wi-fi thing where you scan. Then you can just look at it from the from the diff from the second screen
+
+160
+00:12:48.480 --> 00:12:54.400
+Brianna Kaplan: Yeah, you can also just like type in the IP address as the web page. You don't have to use the QR code
+
+161
+00:12:54.770 --> 00:12:55.925
+motoruser: Oh, okay, cool.
+
+162
+00:12:58.950 --> 00:13:07.859
+motoruser: when you download timestamps and stuff, how do you import it to data view? Those are all fixations. Right?
+
+163
+00:13:07.860 --> 00:13:25.579
+Brianna Kaplan: Yeah, we have some sort of processing script. Ours is a bit complicated because we have 4 different tasks that the kids do. And it's all in one video. And then we chunk the videos, we chunk and sync the videos. And then when we import into data view, we only import that chunk.
+
+164
+00:13:27.031 --> 00:13:37.859
+Brianna Kaplan: I can send you the import function that we have. But I think that there's some back end processing that happens to the Csv. Before that point
+
+165
+00:13:38.900 --> 00:13:41.660
+motoruser: And okay, I see.
+
+166
+00:13:41.660 --> 00:13:42.799
+Brianna Kaplan: That you might need to
+
+167
+00:13:42.800 --> 00:13:43.690
+motoruser: Yeah.
+
+168
+00:13:43.690 --> 00:13:44.200
+Brianna Kaplan: So.
+
+169
+00:13:44.200 --> 00:13:52.699
+motoruser: Yeah, I think I probably just need a script to import data and then create cells. And then I can just manipulate a little bit stuff and then import
+
+170
+00:13:52.700 --> 00:14:00.139
+Brianna Kaplan: Yeah, I can send you the import script that we use. But again, I'm not totally sure the the
+
+171
+00:14:00.810 --> 00:14:11.800
+Brianna Kaplan: the format of their fixation file looks different than the format of the file we use to import. Like the format of the file we use to import only has, like
+
+172
+00:14:12.060 --> 00:14:13.409
+Brianna Kaplan: 3 columns
+
+173
+00:14:14.410 --> 00:14:15.580
+motoruser: Oh, so they are my
+
+174
+00:14:15.580 --> 00:14:21.139
+Brianna Kaplan: Share file has more problems. So there is. I'm not sure.
+
+175
+00:14:24.380 --> 00:14:31.149
+Brianna Kaplan: I'm not totally sure, because the I think the onset and offset of the fixations might be in world time.
+
+176
+00:14:32.253 --> 00:14:33.599
+motoruser: Think so.
+
+177
+00:14:33.600 --> 00:14:41.539
+Brianna Kaplan: And I think we do some manipulation to make it start like at time 0. You know what I mean at the start of the video
+
+178
+00:14:43.600 --> 00:14:44.630
+motoruser: I see.
+
+179
+00:14:45.300 --> 00:14:46.919
+Brianna Kaplan: But I'm not totally sure
+
+180
+00:14:47.100 --> 00:15:01.240
+motoruser: Okay, there's like a live flash. So that's recording in the same video. And then the sync video is synced with the world time. So there must be a way to synchronize everything. It's just I have to think and then change the
+
+181
+00:15:01.240 --> 00:15:07.029
+Brianna Kaplan: We use. We use the world time cause we have 3rd person views, and we sync them to the eye tracker.
+
+182
+00:15:07.360 --> 00:15:15.090
+Brianna Kaplan: And we use world time, but we also have, like a instead of a light flash. We have one of those like directors clapping boards, you know.
+
+183
+00:15:15.540 --> 00:15:16.000
+motoruser: Hmm.
+
+184
+00:15:16.460 --> 00:15:18.430
+Brianna Kaplan: So we use that. But it's like the same thing
+
+185
+00:15:18.430 --> 00:15:22.200
+motoruser: That scene. One movie, okay, okay, got it.
+
+186
+00:15:22.200 --> 00:15:28.034
+Brianna Kaplan: We need to sync the audio, too. So we need cause we have microphones, so we need like a loud noise.
+
+187
+00:15:29.170 --> 00:15:31.550
+Brianna Kaplan: but it should be pretty easy to sync
+
+188
+00:15:32.630 --> 00:15:33.300
+motoruser: Okay.
+
+189
+00:15:33.300 --> 00:15:37.310
+Brianna Kaplan: Yeah, I'm not totally sure. All the stuff that happens to the fixation files.
+
+190
+00:15:39.040 --> 00:15:43.359
+Brianna Kaplan: Our lab tech runs it. But he's not the one that created all of those functions
+
+191
+00:15:43.550 --> 00:15:44.110
+motoruser: Okay.
+
+192
+00:15:44.110 --> 00:15:48.846
+Brianna Kaplan: So he might know some of it, but I don't know how many of the details he knows
+
+193
+00:15:50.120 --> 00:15:54.519
+Brianna Kaplan: But yeah, he should still be able to help you some
+
+194
+00:15:55.530 --> 00:16:02.719
+motoruser: Okay if he can. Well, do you think it's better if you introduce me to him, and I just contact him, or just ask him
+
+195
+00:16:02.720 --> 00:16:11.619
+Brianna Kaplan: I'll ask him to just double check that he has time right now, because he does a lot but he should be willing to help, and then I'll introduce you over email
+
+196
+00:16:12.630 --> 00:16:23.789
+motoruser: Okay, sounds good. Sounds good. Or maybe, if like, send me stuff, and then I can maybe try to figure out. And then if I could not figure out. Then I'll ask him for help. Then
+
+197
+00:16:24.100 --> 00:16:29.680
+Brianna Kaplan: Yeah, I'll send you one of our files that we import, and then the import script
+
+198
+00:16:30.100 --> 00:16:37.589
+motoruser: Sounds good, sounds good, so there are like gaze and a fixation which one should I use?
+
+199
+00:16:38.200 --> 00:16:39.290
+motoruser: They're like
+
+200
+00:16:39.460 --> 00:16:41.060
+Brianna Kaplan: In terms of files
+
+201
+00:16:41.640 --> 00:16:42.795
+motoruser: Yeah, they're like,
+
+202
+00:16:43.360 --> 00:16:45.090
+motoruser: So here, let me share.
+
+203
+00:16:45.540 --> 00:16:53.799
+motoruser: So some downloaded a file here. There's like fixation. Csv links events. And there's case
+
+204
+00:16:53.800 --> 00:16:57.869
+Brianna Kaplan: I'm assuming these is the Xy coordinates. Can you
+
+205
+00:16:57.870 --> 00:17:03.979
+motoruser: Yes, I mute. Yes, I'm mute. Should be where the where the devices integrate
+
+206
+00:17:04.230 --> 00:17:08.119
+Brianna Kaplan: I think gaze is the XY coordinates of the
+
+207
+00:17:08.250 --> 00:17:10.639
+Brianna Kaplan: the gaze point at every moment.
+
+208
+00:17:15.930 --> 00:17:16.750
+Brianna Kaplan: Yeah.
+
+209
+00:17:16.890 --> 00:17:19.100
+Brianna Kaplan: So this is, I think, the
+
+210
+00:17:22.359 --> 00:17:22.839
+Brianna Kaplan: yes
+
+211
+00:17:22.849 --> 00:17:23.899
+motoruser: I am here.
+
+212
+00:17:23.900 --> 00:17:29.109
+Brianna Kaplan: Oh, this is, I'm you real pitch? Yeah. Yeah. So I am you. That's fine. Can you open gaze?
+
+213
+00:17:34.460 --> 00:17:35.280
+Brianna Kaplan: Yeah.
+
+214
+00:17:37.400 --> 00:17:42.329
+Brianna Kaplan: So this is yeah. The XY coordinate of the gaze, point at every frame
+
+215
+00:17:42.640 --> 00:17:44.980
+motoruser: Hmm, okay.
+
+216
+00:17:45.220 --> 00:17:48.679
+Brianna Kaplan: And then expectations should be the onset and offset
+
+217
+00:17:51.680 --> 00:17:53.270
+Brianna Kaplan: of each fixation.
+
+218
+00:17:53.700 --> 00:17:57.519
+motoruser: Hmm! How is the fixation defined here? Do you know that
+
+219
+00:17:58.530 --> 00:18:02.309
+Brianna Kaplan: They have some algorithm that they use. I don't know what their details are
+
+220
+00:18:02.870 --> 00:18:11.460
+motoruser: Okay. So so you you don't fix. You don't change any of the threshold you just export and then use this fixation time and code. It
+
+221
+00:18:11.460 --> 00:18:15.250
+Brianna Kaplan: It's good. Their fixation algorithm is really good.
+
+222
+00:18:15.590 --> 00:18:16.280
+motoruser: Okay.
+
+223
+00:18:16.480 --> 00:18:26.919
+motoruser: so should I. So when I export this onset and offset, should I? In data view, just code what the baby or what the mom is looking at
+
+224
+00:18:26.920 --> 00:18:32.129
+Brianna Kaplan: Yeah. So we just jump. We just jump to each fixation and type in the letter of the Roi
+
+225
+00:18:32.580 --> 00:18:37.110
+motoruser: Okay, is there any case where one fixation has, like 2
+
+226
+00:18:37.590 --> 00:18:42.600
+motoruser: actual 2, 2 actual things like looked at this, and then switch to next, like
+
+227
+00:18:42.600 --> 00:18:53.780
+Brianna Kaplan: There in terms of a switch that will never happen. But if their eyes stay in the same place and like they're looking at one thing, and then another object comes into view, and their eyes don't move. They can be looking at 2 things in one.
+
+228
+00:18:54.520 --> 00:18:59.449
+Brianna Kaplan: So you just pick the thing that's like more important, or the thing
+
+229
+00:18:59.450 --> 00:18:59.790
+motoruser: Thing, that
+
+230
+00:18:59.790 --> 00:19:01.409
+Brianna Kaplan: Looking at longest.
+
+231
+00:19:01.410 --> 00:19:03.420
+motoruser: Okay, does that happen? Often?
+
+232
+00:19:04.130 --> 00:19:09.790
+motoruser: It happens often for us, because parents and kids are sitting playing with toys. And so when, like
+
+233
+00:19:10.650 --> 00:19:16.049
+Brianna Kaplan: They're oftentimes they're just looking like if they're playing with like, okay, they have like
+
+234
+00:19:16.980 --> 00:19:22.509
+Brianna Kaplan: a cup toy and another toy. And they're taking the other toy, and putting it in and out of the cup
+
+235
+00:19:24.050 --> 00:19:31.969
+Brianna Kaplan: And their eyes are staying. In one space like that happens a decent amount. But I feel like with gross motor play. It should be less likely
+
+236
+00:19:33.490 --> 00:19:44.989
+motoruser: So fixation is calculated by eye movement. If the eye didn't move, then that's 1 fixation. Somehow they have a threshold, some cut off line to define what a fixation is
+
+237
+00:19:45.230 --> 00:19:50.630
+Brianna Kaplan: Or sometimes, you know, fixation can be at the boundary between 2 toys or 2 objects.
+
+238
+00:19:50.990 --> 00:19:52.490
+Brianna Kaplan: and you'd have to pick one
+
+239
+00:19:53.190 --> 00:19:54.850
+motoruser: Okay, got it?
+
+240
+00:19:55.280 --> 00:20:02.970
+motoruser: Oh, that's so much information. Bree, I I need to. I need to do a better job
+
+241
+00:20:03.170 --> 00:20:09.620
+motoruser: work on the entire workflow, and then try to understand every step, and then have the workflow itself
+
+242
+00:20:09.620 --> 00:20:14.839
+Brianna Kaplan: There's also another file in there that has the saccade information. If that interests you.
+
+243
+00:20:16.050 --> 00:20:16.840
+motoruser: Yes.
+
+244
+00:20:16.840 --> 00:20:21.549
+Brianna Kaplan: Could be again like the onset and offset of the saccade itself.
+
+245
+00:20:22.520 --> 00:20:26.940
+motoruser: Saccade is eye movement, right just moving from one to another
+
+246
+00:20:26.940 --> 00:20:44.360
+Brianna Kaplan: It's all the stuff in between fixations so like in between every fixation there should be a saccade. And so, if you were, if you cared to be interested in that. You could calculate, like the direction of eye movement, the speed things like that if you cared. But I assume you don't really
+
+247
+00:20:44.360 --> 00:20:45.189
+Brianna Kaplan: care about that.
+
+248
+00:20:45.780 --> 00:20:54.740
+motoruser: There's like a function here that creates heat map based on AI, that you create yourself. Is that helpful? Anyway?
+
+249
+00:20:54.740 --> 00:20:59.839
+Brianna Kaplan: We haven't used that because Chen has his own functions to do that with the Xy coordinate data
+
+250
+00:21:00.480 --> 00:21:03.430
+motoruser: Oh, so we haven't used their built in ones.
+
+251
+00:21:03.860 --> 00:21:12.769
+motoruser: I don't quite, really get ideas. So if you are in the moving scene, like in the free play room. How would you define your Aoi and make sure it's tracking that thing
+
+252
+00:21:12.770 --> 00:21:14.419
+Brianna Kaplan: It's not about.
+
+253
+00:21:14.980 --> 00:21:16.200
+Brianna Kaplan: Oh.
+
+254
+00:21:16.400 --> 00:21:24.160
+Brianna Kaplan: no, their no, no, their heat map isn't very good. Their heat map is only good. Sorry we have tried to use that
+
+255
+00:21:24.610 --> 00:21:27.189
+Brianna Kaplan: heat map is only good if you're like seated.
+
+256
+00:21:27.360 --> 00:21:33.909
+Brianna Kaplan: or if, like, what you care about is just like, are they looking overall in the middle of the screen versus the outsides
+
+257
+00:21:33.910 --> 00:21:40.099
+motoruser: Yeah, so, so, so, what what does Chen do with his own program?
+
+258
+00:21:41.527 --> 00:21:44.149
+Brianna Kaplan: He's mostly just caring about like.
+
+259
+00:21:45.080 --> 00:21:50.680
+Brianna Kaplan: where are they looking in the scene? So for like a task where they're seated at the table.
+
+260
+00:21:50.840 --> 00:21:59.969
+Brianna Kaplan: You can have a heat map to show like, okay, parents faces up here, and there's like a hotspot up here, and then there's like a hotspot down for the toys. If you look at
+
+261
+00:22:00.890 --> 00:22:05.350
+Brianna Kaplan: John Franchak has a paper that came out in 2024,
+
+262
+00:22:06.350 --> 00:22:10.609
+Brianna Kaplan: and I'm pretty sure he's got heat maps. Let me let me double check
+
+263
+00:22:11.130 --> 00:22:16.680
+motoruser: So is that heat map based on like data view coding like
+
+264
+00:22:16.680 --> 00:22:25.550
+Brianna Kaplan: He did it, based on data view coding. Oh, sorry. Yeah. Okay. I think he did more like Matlab object detection type of coding.
+
+265
+00:22:25.700 --> 00:22:28.890
+Brianna Kaplan: But you can just do it for for eyes if you want.
+
+266
+00:22:29.430 --> 00:22:30.763
+Brianna Kaplan: Oh, here
+
+267
+00:22:31.870 --> 00:22:33.660
+motoruser: Pay out, I'll let you share
+
+268
+00:22:33.950 --> 00:22:35.200
+Brianna Kaplan: Can I? Okay.
+
+269
+00:22:35.810 --> 00:22:37.380
+motoruser: Yes. Okay.
+
+270
+00:22:43.860 --> 00:22:45.479
+Brianna Kaplan: You see this paper
+
+271
+00:22:47.436 --> 00:22:56.840
+Brianna Kaplan: So I think this is yeah. It's just when they're looking at the face. Where are they looking when they're looking at the toy. Where are they looking? So it's just showing that like
+
+272
+00:22:57.010 --> 00:23:00.389
+Brianna Kaplan: when they look at certain things, where is it? In the visual field
+
+273
+00:23:01.650 --> 00:23:05.529
+motoruser: But is that face in a free play, setting
+
+274
+00:23:05.530 --> 00:23:08.440
+Brianna Kaplan: No, they're seated at a table across
+
+275
+00:23:08.440 --> 00:23:10.850
+motoruser: Oh, okay.
+
+276
+00:23:11.150 --> 00:23:18.500
+motoruser: But then, somehow, that it's centered on the face. Right? That heat maps like the chorus probably is the middle.
+
+277
+00:23:18.500 --> 00:23:19.580
+motoruser: No resource
+
+278
+00:23:19.580 --> 00:23:25.559
+Brianna Kaplan: It's. This is just the this is showing that when infants look at the face they center it in their field of view.
+
+279
+00:23:25.560 --> 00:23:26.870
+motoruser: Oh, I see!
+
+280
+00:23:26.870 --> 00:23:27.480
+Brianna Kaplan: You.
+
+281
+00:23:27.670 --> 00:23:32.070
+Brianna Kaplan: So it's just the XY coordinate of the gaze when the looking at space
+
+282
+00:23:32.070 --> 00:23:38.859
+motoruser: While they're so like, take out those fixations of the face, and then see where the Xy coordinate is
+
+283
+00:23:38.860 --> 00:23:41.950
+Brianna Kaplan: Yeah, but what like is in the
+
+284
+00:23:42.250 --> 00:23:45.990
+motoruser: But what if the face is not in the middle of the scene
+
+285
+00:23:46.690 --> 00:23:49.090
+Brianna Kaplan: That's what this is, showing that it's at the top
+
+286
+00:23:50.760 --> 00:23:55.429
+motoruser: So the so the face is always on the upper upper part of the scene.
+
+287
+00:23:55.430 --> 00:23:59.489
+Brianna Kaplan: Yeah, because I mean, that's the way that, like the the scene is set up
+
+288
+00:23:59.490 --> 00:24:03.305
+motoruser: Okay, I see. Got it. That makes sense.
+
+289
+00:24:03.730 --> 00:24:07.387
+Brianna Kaplan: Because kids are lower, the parent is going to become high.
+
+290
+00:24:08.900 --> 00:24:09.460
+Brianna Kaplan: But yeah.
+
+291
+00:24:09.460 --> 00:24:27.070
+Brianna Kaplan: so this is just like Xy coordinates of gaze when they're looking at a certain object. So like you could do something like this, too, of like, Okay, when parents are looking at their kids faces, is it in the center. If this is a question that you cared about, maybe read this paper. Just so. You have an idea of, like the things you can do
+
+292
+00:24:27.460 --> 00:24:28.909
+motoruser: Okay, what's the title?
+
+293
+00:24:34.660 --> 00:24:38.289
+motoruser: There are no changes in how? I'll just take a screenshot
+
+294
+00:24:38.460 --> 00:24:39.130
+Brianna Kaplan: Okay.
+
+295
+00:24:39.670 --> 00:24:40.819
+motoruser: Okay. Done.
+
+296
+00:24:41.460 --> 00:24:56.030
+Brianna Kaplan: Again he did some specific coding of like locations of toys and face which you don't necessarily need to do. But I think you could still get something like this without doing that, because you have the Xy coordinates of the gaze
+
+297
+00:24:58.240 --> 00:25:05.330
+motoruser: Okay, cool, I think, with that Xy currently, either with this platform or just write something
+
+298
+00:25:05.330 --> 00:25:05.710
+Brianna Kaplan: It should be
+
+299
+00:25:05.710 --> 00:25:06.699
+motoruser: It was a lot of free
+
+300
+00:25:06.700 --> 00:25:12.440
+Brianna Kaplan: Yeah, you should. Making a key map should not be that hard in like Matlab or R, or something
+
+301
+00:25:12.760 --> 00:25:21.490
+motoruser: Yeah, yeah. Okay, so that platform does not create anything for you other than calculate fixation. You don't rely on it.
+
+302
+00:25:21.490 --> 00:25:26.829
+Brianna Kaplan: No, we don't use anything, but Jen has a fancy system for doing lots of stuff, so
+
+303
+00:25:27.210 --> 00:25:28.420
+Brianna Kaplan: we don't need it
+
+304
+00:25:28.420 --> 00:25:35.219
+motoruser: Secret stuff. Okay, got it. Thank you. So much. Free. I think that's a lot of useful information
+
+305
+00:25:35.220 --> 00:25:46.370
+Brianna Kaplan: Yeah, let me know if you have questions, and I will try to connect you, or I'll send you stuff, and then I'll send you when I get in later today, and then if it doesn't work, I'll connect you to our lab tech
+
+306
+00:25:46.710 --> 00:25:52.260
+motoruser: Okay, I'll I'll try to do it myself. If it doesn't work, I'll let you know. Thanks so much
+
+307
+00:25:52.260 --> 00:25:53.250
+Brianna Kaplan: Of course.
+
+308
+00:25:53.940 --> 00:25:56.119
+Brianna Kaplan: Happy Friday. Talk to you soon
+
+309
+00:25:56.490 --> 00:25:58.239
+motoruser: You, too. Bye-bye.
+
+310
+00:25:58.240 --> 00:25:58.790
+Brianna Kaplan: Oh!
+
